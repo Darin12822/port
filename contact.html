@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact Darin">
+<title>Contact | Darin</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:#0f172a;
+}
+
+.nav-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    max-width:1100px;
+    margin:auto;
+    padding:1rem;
+}
+
+.nav-links{
+    display:flex;
+    gap:1rem;
+    list-style:none;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    padding:0.5rem;
+}
+
+.nav-links a:hover,
+.nav-links a:focus{
+    background:#38bdf8;
+    color:black;
+}
+
+.active{
+    background:#38bdf8;
+    color:black !important;
+}
+
+main{
+    max-width:800px;
+    margin:auto;
+    padding:2rem;
+}
+
+form{
+    border:1px solid #ddd;
+    padding:2rem;
+    border-radius:10px;
+}
+
+label{
+    display:block;
+    margin-top:1rem;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:0.8rem;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline:3px solid #38bdf8;
+}
+
+.radio-group{
+    margin-top:1rem;
+}
+
+.radio-group input{
+    width:auto;
+}
+
+.buttons{
+    margin-top:1rem;
+}
+
+button{
+    padding:0.8rem 1.2rem;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.submit-btn{
+    background:#38bdf8;
+}
+
+.reset-btn{
+    background:#ddd;
+}
+
+button:hover,
+button:focus{
+    opacity:0.8;
+}
+
+.contact-info{
+    margin-top:2rem;
+}
+
+footer{
+    text-align:center;
+    background:#0f172a;
+    color:white;
+    padding:1rem;
+    margin-top:2rem;
+}
+
+.top-btn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    padding:12px;
+    border-radius:40px;
+}
+
+@media(max-width:768px){
+    .nav-container{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body id="top">
+
+<nav>
+<div class="nav-container">
+<h2 style="color:white;">Darin</h2>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html" class="active">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<main>
+
+<h1>Contact Me</h1>
+
+<form>
+
+<label for="name">Name *</label>
+<input type="text" id="name" required>
+
+<label for="email">Email *</label>
+<input type="email" id="email" required>
+
+<label for="topic">Reason for Contact</label>
+<select id="topic">
+<option>General Inquiry</option>
+<option>Project Discussion</option>
+<option>Job Opportunity</option>
+</select>
+
+<div class="radio-group">
+<p>Preferred Contact Method</p>
+
+<input type="radio" id="email-contact" name="contact">
+<label for="email-contact">Email</label>
+
+<input type="radio" id="phone-contact" name="contact">
+<label for="phone-contact">Phone</label>
+</div>
+
+<label for="message">Message</label>
+<textarea id="message" rows="5"></textarea>
+
+<label>
+<input type="checkbox">
+Subscribe to Newsletter
+</label>
+
+<div class="buttons">
+<button type="submit" class="submit-btn">Submit</button>
+<button type="reset" class="reset-btn">Reset</button>
+</div>
+
+</form>
+
+<div class="contact-info">
+<h2>Contact Information</h2>
+
+<p>Email: darin321@gmail.com</p>
+
+<p>
+LinkedIn:
+<a href="#">Add Your LinkedIn URL Here</a>
+</p>
+
+<p>
+GitHub:
+<a href="#">Add Your GitHub URL Here</a>
+</p>
+</div>
+
+</main>
+
+<footer>
+<p>&copy; 2026 Darin</p>
+<p>
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="projects.html">Projects</a>
+</p>
+</footer>
+
+<a href="#top" class="top-btn">Top</a>
+
+</body>
+</html>

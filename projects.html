@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Projects by Darin">
+<title>Projects | Darin</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:#0f172a;
+}
+
+.nav-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1rem;
+    max-width:1100px;
+    margin:auto;
+}
+
+.nav-links{
+    display:flex;
+    gap:1rem;
+    list-style:none;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    padding:0.5rem;
+}
+
+.nav-links a:hover,
+.nav-links a:focus{
+    background:#38bdf8;
+    color:black;
+}
+
+.active{
+    background:#38bdf8;
+    color:black !important;
+}
+
+main{
+    max-width:1100px;
+    margin:auto;
+    padding:2rem;
+}
+
+.project-grid{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1rem;
+}
+
+.project-card{
+    flex:1 1 300px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    overflow:auto;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+}
+
+.project-card img{
+    width:100%;
+}
+
+.content{
+    padding:1rem;
+}
+
+.tech{
+    display:inline-block;
+    background:#38bdf8;
+    padding:0.3rem 0.7rem;
+    border-radius:20px;
+    margin:0.2rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:1rem;
+    background:#0f172a;
+    color:white;
+    text-decoration:none;
+    padding:0.7rem 1rem;
+    border-radius:5px;
+}
+
+.btn:hover,
+.btn:focus{
+    background:#38bdf8;
+    color:black;
+}
+
+footer{
+    text-align:center;
+    background:#0f172a;
+    color:white;
+    padding:1rem;
+    margin-top:2rem;
+}
+
+.top-btn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    padding:12px;
+    border-radius:40px;
+}
+
+@media(max-width:768px){
+    .nav-container{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body id="top">
+
+<nav>
+<div class="nav-container">
+<h2 style="color:white;">Darin</h2>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="projects.html" class="active">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<main>
+
+<h1>Projects</h1>
+
+<div class="project-grid">
+
+<div class="project-card">
+<img src="https://picsum.photos/400/250?random=11" alt="Form project image">
+<div class="content">
+<h3>Form</h3>
+<p>Responsive and accessible web form project.</p>
+<span class="tech">HTML</span>
+<span class="tech">CSS</span>
+<a href="#" class="btn">View Case Study</a>
+</div>
+</div>
+
+<div class="project-card">
+<img src="https://picsum.photos/400/250?random=12" alt="Blog project image">
+<div class="content">
+<h3>Blog</h3>
+<p>Semantic blogging platform with clean design.</p>
+<span class="tech">HTML</span>
+<span class="tech">CSS</span>
+<a href="#" class="btn">View Case Study</a>
+</div>
+</div>
+
+<div class="project-card">
+<img src="https://picsum.photos/400/250?random=13" alt="Website project image">
+<div class="content">
+<h3>Website</h3>
+<p>Modern portfolio website showcasing skills and projects.</p>
+<span class="tech">HTML</span>
+<span class="tech">CSS</span>
+<span class="tech">Flexbox</span>
+<a href="#" class="btn">View Case Study</a>
+</div>
+</div>
+
+</div>
+
+</main>
+
+<footer>
+<p>&copy; 2026 Darin</p>
+</footer>
+
+<a href="#top" class="top-btn">Top</a>
+
+</body>
+</html>

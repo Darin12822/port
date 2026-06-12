@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="About Darin">
+<title>About | Darin</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    font-size:1rem;
+    line-height:1.7;
+    color:#222;
+}
+
+.skip-link{
+    position:absolute;
+    left:-9999px;
+}
+
+.skip-link:focus{
+    left:10px;
+    top:10px;
+    background:black;
+    color:white;
+    padding:10px;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:#0f172a;
+    z-index:1000;
+}
+
+.nav-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    max-width:1100px;
+    margin:auto;
+    padding:1rem;
+}
+
+.nav-links{
+    display:flex;
+    gap:1rem;
+    list-style:none;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    padding:0.5rem;
+    border-radius:5px;
+}
+
+.nav-links a:hover,
+.nav-links a:focus{
+    background:#38bdf8;
+    color:black;
+}
+
+.active{
+    background:#38bdf8;
+    color:black !important;
+}
+
+main{
+    max-width:900px;
+    margin:auto;
+    padding:2rem;
+}
+
+.profile{
+    text-align:center;
+}
+
+.profile img{
+    border-radius:50%;
+    width:220px;
+}
+
+h1{
+    margin:1rem 0;
+    font-size:2rem;
+}
+
+.bio{
+    margin-bottom:2rem;
+    font-size:1.1rem;
+}
+
+.skills{
+    margin-top:1rem;
+}
+
+.skills li{
+    display:inline-block;
+    background:#38bdf8;
+    margin:0.3rem;
+    padding:0.5rem 1rem;
+    border-radius:20px;
+    list-style:none;
+}
+
+.education{
+    margin-top:2rem;
+}
+
+footer{
+    text-align:center;
+    background:#0f172a;
+    color:white;
+    padding:1rem;
+    margin-top:2rem;
+}
+
+footer a{
+    color:#38bdf8;
+}
+
+.top-btn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    padding:12px;
+    border-radius:40px;
+}
+
+@media(max-width:768px){
+    .nav-container{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body id="top">
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<nav>
+<div class="nav-container">
+<h2 style="color:white;">Darin</h2>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html" class="active">About</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<main id="main-content">
+
+<section class="profile">
+<img src="https://picsum.photos/id/100/300/300" alt="Profile picture of Darin">
+
+<h1>About Me</h1>
+
+<p class="bio">
+I am Darin, a Mechanical Engineer and Web Developer with a strong interest in design, engineering analysis, and web technologies. I enjoy creating practical solutions through engineering tools while also building responsive and accessible websites. My goal is to combine technical problem-solving with modern digital experiences.
+</p>
+</section>
+
+<section>
+<h2>Skills</h2>
+<ul class="skills">
+<li>SolidWorks</li>
+<li>HTML/CSS</li>
+<li>Python</li>
+<li>Ansys</li>
+</ul>
+</section>
+
+<section class="education">
+<h2>Education</h2>
+<ul>
+<li>B-Tech</li>
+<li>KTU</li>
+<li>Graduation Year: 2025</li>
+</ul>
+</section>
+
+</main>
+
+<footer>
+<p>&copy; 2026 Darin</p>
+<p>
+<a href="index.html">Home</a> |
+<a href="projects.html">Projects</a> |
+<a href="contact.html">Contact</a>
+</p>
+</footer>
+
+<a href="#top" class="top-btn">Top</a>
+
+</body>
+</html>
